@@ -1,0 +1,20 @@
+{
+  "name": "muhajir-crab-ai-wa-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp AI Bot Muhajir (Crab AI) dengan Panel Kawalan Web",
+  "main": "wa-bot.js",
+  "scripts": {
+    "start": "node wa-bot.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@google/genai": "latest",
+    "@whiskeysockets/baileys": "latest",
+    "express": "latest",
+    "pino": "latest",
+    "qrcode": "latest",
+    "qrcode-terminal": "latest"
+  }
+}

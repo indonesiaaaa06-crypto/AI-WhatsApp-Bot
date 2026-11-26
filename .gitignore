@@ -1,0 +1,7 @@
+node_modules/
+.env
+settings.json
+baileys_auth/
+.wwwebjs_auth/
+.wwwebjs_cache/
+*.log
